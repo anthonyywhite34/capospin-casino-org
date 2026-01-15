@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capospin-casino.org/sitemap.xml
